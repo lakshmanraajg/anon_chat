@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Anonymous Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Anonymous Private Chat</h2>
+<button onclick="create()">Create Private Link</button>
+
+<script>
+function create() {
+  const id = crypto.getRandomValues(new Uint32Array(4)).join("");
+  window.location.href = `/chat/${id}`;
+}
+</script>
+
+</body>
+</html>
